@@ -1,6 +1,6 @@
 My name is Abhijeet Raj
 
 
-skills - skills in fronted development, learning AI
+skills - skills in fronted development, 
 
 currently in PW IOI pune
